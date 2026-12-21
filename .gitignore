@@ -1,0 +1,18 @@
+# Local Claude Code settings (may contain personal preferences)
+.claude/settings.local.json
+
+# Secrets and API keys
+.env
+.env.*
+
+# Downloaded subtitle and video files from yt-dlp
+*.vtt
+*.srt
+*.mp4
+*.webm
+*.part
+*.info.json
+
+# Python caches
+__pycache__/
+*.pyc
